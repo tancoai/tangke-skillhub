@@ -1,99 +1,78 @@
-# Skill 工坊完整清单
+# 唐可创研 SkillHub 公开 Skill 清单
 
-> 全部描述为腾讯 Skill Hub 企业页官方原文（2026-08-21 抓取）。
+主入口：https://skillhub.cn/enterprise/org-j3zmzop1
 
-## 榫卯｜把交付标准扣到严丝合缝的 Skill
+数据来源：SkillHub 企业公开页，2026-08-28 18:16 CST 读回。当前公开 21 个 Skill，总下载 393。
 
-- **官方描述**：榫卯专注验收，不替代创作本身，而是把完成标准钉牢：什么算通过、什么必须失败、边界在哪里、证据如何保存。它适合 Skill、代码、设计、文案和客户项目的交付前检查。
-- **详情页**：https://skillhub.cn/skills/sunmao-payskill
-- **下载量**：5
+## 开发交付与 Pay Skill
 
-## 辩真｜把说法放回证据里的核验 Skill
+- [桥匠：SkillHub Pay 改造发布 Skill](https://skillhub.cn/skills/tanco/tencent-skillhub-pay-adapter)  
+  把普通 Codex/Agent Skill 改造成腾讯 SkillHub Pay Skill 候选包，检查结构、版本、服务入口、402 支付说明、订单重试、查单履约、密钥边界和打包卫生。
 
-- **官方描述**：辩真把一句话、一份材料、一个承诺放回证据、时间和利益关系里重新看。它会拆出哪些说法可以核查、哪些证据还不够、哪里可能有风险。新人可以借它建立判断框架，团队也能在采购、内容、投研和合规沟通前先把地基铺稳。
-- **详情页**：https://skillhub.cn/skills/bianzhen-payskill
-- **下载量**：5
+- [连珠｜把五道工序串成开发闭环的 Skill](https://skillhub.cn/skills/tanco/tanco-lianzhu-devchain-payskill)  
+  先找方向，再模拟体验，随后制定验收，接着打磨质量，最后监听反馈。
 
-## 关系沙盘｜十六型人格的互动流转 Skill
+- [榫卯｜把交付标准扣到严丝合缝的 Skill](https://skillhub.cn/skills/tanco/tanco-sunmao-acceptance-payskill)  
+  把完成标准、失败条件、边界和证据保存方式钉牢。
 
-- **官方描述**：关系沙盘以十六型人格为入口，把两个人的靠近、误解、退让和拉扯做成可编辑的互动推演。它适合轻量自我观察、沟通讨论和关系内容创作，让新人看得懂关系里的变化，也让熟悉人格模型的人有材料继续分析。
-- **详情页**：https://skillhub.cn/skills/relationship-dynamics-payskill
-- **下载量**：5
+- [传灯｜让项目火种不断的交接 Skill](https://skillhub.cn/skills/tanco/tanco-chuandeng-handoff-payskill)  
+  把会话、文件、命令输出和决策背景整理成下一位执行者能接手的交接结构。
 
-## 灼见｜穿过噪声看见深层判断的 Skill
+## 分析洞察与判断
 
-- **官方描述**：灼见用于分析商业模式、产品承诺、技术叙事、平台能力或组织动作。它会穿过表层说法，看结构、动机、证据、反例和下一步含义，帮助团队在信息很吵的时候，形成更稳、更深、也更值得下注的判断。
-- **详情页**：https://skillhub.cn/skills/zhuojian-payskill
-- **下载量**：4
+- [辩真｜把说法放回证据里的核验 Skill](https://skillhub.cn/skills/tanco/tanco-bianzhen-factcheck-payskill)  
+  把结论、项目、供应商、投放承诺或公开材料拆成可核查声明，按来源可靠性、交叉印证、利益相关与时间有效性给出判断。
 
-## 沙盘｜让发布之前先走一遍的体验推演 Skill
+- [灼见｜穿过噪声看见深层判断的 Skill](https://skillhub.cn/skills/tanco/tanco-zhuojian-payskill)  
+  分析商业模式、平台能力、产品承诺、技术叙事、组织动作或内容主张。
 
-- **官方描述**：沙盘让产品、服务、内容或 Skill 在真正发布前先走一遍。它会推演用户如何进入、理解、卡住、放弃或继续追问，帮助团队提前看见体验里的坑。适合发布前校准体验、检查教程路径和预演交付风险。
-- **详情页**：https://skillhub.cn/skills/shapan-payskill
-- **下载量**：4
+- [泉眼｜从混沌里找到机会源流的探路 Skill](https://skillhub.cn/skills/tanco/tanco-quanyan-opportunity-payskill)  
+  把早期想法、材料或商业疑问整理成调查路径、优先级、证据需求和下一步行动。
 
-## 泉眼｜从混沌里找到机会源流的探路 Skill
+- [铎声｜听清公开回响的线索监测 Skill](https://skillhub.cn/skills/tanco/tanco-duosheng-signal-payskill)  
+  从公开网络、社区、文档和反馈信号里区分趋势、噪声和需要跟进的风险。
 
-- **官方描述**：泉眼从想法、材料和商业疑问里找源头，把模糊问题整理成机会、证据、约束、优先级和下一步路径。新人能拿到一张能走的地图，专业团队也能更快判断这件事值不值得继续深挖。
-- **详情页**：https://skillhub.cn/skills/quanyan-payskill
-- **下载量**：4
+- [寻价灯｜照见同款价差与来路的比价 Skill](https://skillhub.cn/skills/tanco/xunjiadeng-price-comparison)  
+  输入商品原址与题名，沿淘宝、天猫、京东、拼多多、闲鱼等公开来路找同款、辨价格与店铺信息。
 
-## 连珠｜把五道工序串成开发闭环的 Skill
+## 内容创意与体验
 
-- **官方描述**：连珠是相光域 Skill 工坊的开发链总控：先找方向，再模拟体验，随后制定验收，接着打磨质量，最后监听反馈。它适合希望把单个点子变成可发布、可迭代、可复盘 Skill 的团队。
-- **详情页**：https://skillhub.cn/skills/lianzhu-payskill
-- **下载量**：4
+- [察言｜听见人声的文案审校 Skill](https://skillhub.cn/skills/tanco/tanco-chayan-copywriting-payskill)  
+  扫描中文引流贴、广告贴和服务宣传贴的 AI 味、广告味、具体性与命中明细。
 
-## 护墙｜为改动留住边界与分寸的守护 Skill
+- [会意 · 让 Agent 听懂你真正想说的](https://skillhub.cn/skills/tanco/huiyi)  
+  每次消息先判断闲聊还是需求；需求类输入先补全目标、范围、限制和完成标准。
 
-- **官方描述**：护墙用来守住改动的边界：哪些已经确认，哪些不能碰，哪些证据要留下，哪些承诺不能写过头。它适合代码、文案、Skill 和客户交付前的检查，让团队在快速推进时仍保有分寸、底线和安全感。
-- **详情页**：https://skillhub.cn/skills/huqiang-payskill
-- **下载量**：4
+- [沙盘｜让发布之前先走一遍的体验推演 Skill](https://skillhub.cn/skills/tanco/tanco-shapan-simulation-payskill)  
+  把产品、内容、服务或 Skill 放进可控场景里试运行，观察用户如何进入、理解、完成、放弃或追问。
 
-## 铎声｜听清公开回响的线索监测 Skill
+- [千面｜让方案经过众人眼睛的试映 Skill](https://skillhub.cn/skills/tanco/tanco-qianmian-perspective-payskill)  
+  用新人、专家、谨慎者、困惑者、极简主义者、创作者等视角预演方案。
 
-- **官方描述**：铎声负责听外面的回响。它从公开网络、社区、文档和反馈信号中整理变化，分辨哪些是趋势、哪些只是噪声、哪些值得继续跟进。适合发布后观察、竞品追踪、舆情留痕、插件生态监测和内容选题前的事实准备。
-- **详情页**：https://skillhub.cn/skills/jing-payskill
-- **下载量**：4
+- [唤名｜让名字过耳入心的音义核验 Skill](https://skillhub.cn/skills/tanco/tanco-huanming-naming-payskill)  
+  核验中文品牌、产品、公司、店铺或人名候选的生僻字、多音字、恶谐音、负面字和长度结构风险。
 
-## 淬炉｜把 Skill 炼成器物的打磨 Skill
+## 质检安全与边界
 
-- **官方描述**：淬炉面向 Skill 作者和产品团队，提供从想法、说明、脚本、验收、定价到发布材料的质量打磨。它不是泛泛润色，而是检查新人是否能用、专业用户是否信、平台是否能审、长期维护是否能接得住。
-- **详情页**：https://skillhub.cn/skills/cuilu-payskill
-- **下载量**：4
+- [护墙｜为改动留住边界与分寸的守护 Skill](https://skillhub.cn/skills/tanco/tanco-huqiang-guardrail-payskill)  
+  检查哪些内容已获批、哪些不能动、哪些证据必须保留、哪些风险要阻止。
 
-## 传灯｜让项目火种不断的交接 Skill
+- [淬炉｜把 Skill 炼成器物的打磨 Skill](https://skillhub.cn/skills/tanco/tanco-cuilu-quality-payskill)  
+  从想法、说明、脚本、验收、定价到发布材料做质量打磨。
 
-- **官方描述**：传灯做的是“把火递下去”。它会把会话、文件、命令、证据、待办和决策背景整理成下一位执行者能接住的交接包。适合长项目、跨线程协作、换 Agent 和交付前备份，让上下文不散，责任边界不糊，下一步有路可走。
-- **详情页**：https://skillhub.cn/skills/chuandeng-payskill
-- **下载量**：4
+- [铜镜｜照见包体隐患的上架体检 Skill](https://skillhub.cn/skills/tanco/tanco-tongjing-package-check-payskill)  
+  接收受限大小的 Skill ZIP，做结构合规、静态安全、声明一致、文档完备和打包卫生检查。
 
-## 唤名｜让名字过耳入心的音义核验 Skill
+- [Mac 磁盘清理](https://skillhub.cn/skills/tanco/mac-cleaner)  
+  扫描 macOS 大文件、重复文件、缓存和应用残留，逐项确认后才移入废纸篓。
 
-- **官方描述**：唤名把一个中文名字放到声音、字形、含义和联想里走一遍，检查生僻字、多音字、尴尬谐音、负面联想和结构长度。适合品牌名、产品名、店铺名和人名候选在正式使用前做一次温柔但严谨的筛查。
-- **详情页**：https://skillhub.cn/skills/huanming-payskill
-- **下载量**：4
+- [Windows 磁盘清理](https://skillhub.cn/skills/tanco/windows-cleaner)  
+  扫描 Windows 用户目录中的大文件、重复文件、旧缓存和应用残留，逐项确认后才移入系统回收站。
 
-## 知命｜以星图观照紫微命盘 Skill
+## 轻应用
 
-- **官方描述**：知命以紫微斗数为镜，把出生辰、命盘、运限和关系线索整理成更容易阅读的图景。它适合传统文化探索、自我观察和内容创作，让复杂命理结构变得清楚可看；它提供的是文化参考与观察视角，不把命盘说成决定人生的铁律。
-- **详情页**：https://skillhub.cn/skills/ziwei-doushu-payskill
-- **下载量**：4
+- [知命｜以星图观照紫微命盘 Skill](https://skillhub.cn/skills/tanco/tanco-zhiming-ziwei-payskill)  
+  调用随包提供的 iztro 确定性引擎，生成命盘 JSON、运限摘要或自包含 HTML 命盘；仅作传统文化娱乐参考。
 
-## 察言｜听见人声的文案审校 Skill
-
-- **官方描述**：察言替你听一段文字里有没有“人声”。它会检查中文宣传贴、引流文和服务介绍中的机器感、广告腔、空话和细节不足，指出哪里不自然、哪里不可信、哪里需要补实。新人能用它改出更像真人说的话，团队也能把它当作发布前的语感与可信度审校。
-- **详情页**：https://skillhub.cn/skills/chayan-payskill
-- **下载量**：4
-
-## 千面｜让方案经过众人眼睛的试映 Skill
-
-- **官方描述**：千面让一个方案同时经过新人、专家、谨慎者、困惑者、极简主义者和创作者的眼睛。它会帮你提前看见哪里难懂、哪里冒犯、哪里冗余、哪里缺少说服力。适合产品、文案、教程、定价页和 Skill 说明发布前做体验预演。
-- **详情页**：https://skillhub.cn/skills/qianmian-payskill
-- **下载量**：3
-
-## 铜镜｜照见包体隐患的上架体检 Skill
-
-- **官方描述**：铜镜会在 Skill 上架、安装或交付前，替你检查包体是否干净、说明是否清楚、结构是否完整、脚本是否有明显风险。它把不容易看见的问题整理成一份可读的体检报告，让新人少踩坑，也让团队在交付前多一道稳妥的把关。
-- **详情页**：https://skillhub.cn/skills/tongjing-payskill
-- **下载量**：3
+- [关系沙盘｜十六型人格的互动流转 Skill](https://skillhub.cn/skills/tanco/tanco-guanxi-shapan-payskill)  
+  通过 HTTP JSON 接口生成自包含、可编辑的关系动态 HTML 沙盘；MBTI 仅作娱乐化自我观察框架。
